@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Certified energy audits, CPE certificates, and nZEB compliance reports for buildings and homes across Romania. Fast, affordable, 100% approval rate."/>
+  <title>Precision Architect | Certified Energy Audits Romania</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="assets/css/styles.css"/>
+
+  <!-- Tailwind Config (Material Design 3 color system) -->
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'on-background':              '#191c1d',
+            'surface-container-lowest':   '#ffffff',
+            'inverse-surface':            '#2e3132',
+            'on-tertiary-container':      '#45a84a',
+            'surface':                    '#f8f9fa',
+            'on-surface':                 '#191c1d',
+            'surface-container-low':      '#f3f4f5',
+            'outline':                    '#747780',
+            'surface-tint':               '#3e5f92',
+            'on-error':                   '#ffffff',
+            'on-primary':                 '#ffffff',
+            'inverse-primary':            '#a9c7ff',
+            'surface-container-highest':  '#e1e3e4',
+            'surface-container-high':     '#e7e8e9',
+            'secondary-container':        '#a0f399',
+            'surface-bright':             '#f8f9fa',
+            'secondary':                  '#1b6d24',
+            'on-secondary':               '#ffffff',
+            'surface-dim':                '#d9dadb',
+            'on-error-container':         '#93000a',
+            'primary-container':          '#002d5e',
+            'error-container':            '#ffdad6',
+            'inverse-on-surface':         '#f0f1f2',
+            'background':                 '#f8f9fa',
+            'on-secondary-container':     '#217128',
+            'tertiary':                   '#001e03',
+            'error':                      '#ba1a1a',
+            'on-surface-variant':         '#43474f',
+            'primary-fixed':              '#d6e3ff',
+            'tertiary-container':         '#003609',
+            'outline-variant':            '#c3c6d0',
+            'surface-variant':            '#e1e3e4',
+            'on-primary-fixed':           '#001b3d',
+            'primary':                    '#001939',
+            'surface-container':          '#edeeef',
+            'primary-fixed-dim':          '#a9c7ff',
+            'on-primary-container':       '#7696cd',
+            'on-tertiary':                '#ffffff',
+          },
+          fontFamily: {
+            headline: ['Manrope', 'sans-serif'],
+            body:     ['Inter', 'sans-serif'],
+            label:    ['Inter', 'sans-serif'],
+          },
+          borderRadius: {
+            DEFAULT: '0.125rem',
+            lg:      '0.25rem',
+            xl:      '0.5rem',
+            '2xl':   '1rem',
+            '3xl':   '1.5rem',
+            full:    '9999px',
+          },
+        },
+      },
+    };
+  </script>
+</head>
+
+<body class="bg-surface text-on-surface font-body antialiased">
+
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress" class="scroll-progress-bar" role="progressbar" aria-hidden="true"></div>
+
+  <!-- Mobile Nav Overlay -->
+  <div id="mobile-nav-overlay" class="mobile-nav-overlay" aria-hidden="true"></div>
+
+  <!-- ═══ Mobile Navigation Drawer ═══ -->
+  <div id="mobile-nav-drawer" class="mobile-nav-drawer" role="dialog" aria-modal="true" aria-label="Navigation menu">
+    <div class="flex flex-col h-full p-8">
+      <!-- Drawer Header -->
+      <div class="flex justify-between items-center mb-10">
+        <span class="text-xl font-extrabold text-primary font-headline tracking-tight">Precision Architect</span>
+        <button id="mobile-nav-close" aria-label="Close navigation menu"
+                class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container transition-colors">
+          <span class="material-symbols-outlined text-2xl text-primary">close</span>
+        </button>
+      </div>
+
+      <!-- Drawer Links -->
+      <nav class="flex flex-col flex-1" role="navigation" aria-label="Mobile navigation">
+        <a href="#services"     class="py-5 text-xl font-bold text-primary border-b border-outline-variant/50 hover:text-secondary transition-colors">Services</a>
+        <a href="#process"      class="py-5 text-xl font-bold text-primary border-b border-outline-variant/50 hover:text-secondary transition-colors">Process</a>
+        <a href="#expertise"    class="py-5 text-xl font-bold text-primary border-b border-outline-variant/50 hover:text-secondary transition-colors">Expertise</a>
+        <a href="#portfolio"    class="py-5 text-xl font-bold text-primary border-b border-outline-variant/50 hover:text-secondary transition-colors">Portfolio</a>
+        <a href="#testimonials" class="py-5 text-xl font-bold text-primary hover:text-secondary transition-colors">Testimonials</a>
+      </nav>
+
+      <!-- Drawer CTAs -->
+      <div class="mt-8 space-y-3">
+        <a href="#contact" class="block w-full bg-secondary text-white text-center py-4 rounded-2xl font-bold text-base hover:opacity-90 transition-opacity">
+          Request a Quote
+        </a>
+        <a href="tel:+40700000000" class="block w-full bg-surface-container text-primary text-center py-4 rounded-2xl font-bold text-base hover:bg-surface-container-high transition-colors">
+          <span class="material-symbols-outlined icon-fill text-base align-middle mr-1">phone</span>
+          +40 700 000 000
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ Top Navigation Bar ═══ -->
+  <header id="main-header" class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl shadow-sm transition-all duration-300">
+    <nav class="flex items-center justify-between px-6 md:px-8 py-4 max-w-7xl mx-auto" role="navigation" aria-label="Main navigation">
+      <a href="#" class="text-xl font-extrabold tracking-tighter text-blue-900 font-headline" aria-label="Precision Architect – home">
+        Precision Architect
+      </a>
+
+      <!-- Desktop Links -->
+      <div class="hidden md:flex items-center gap-8">
+        <a class="nav-link text-slate-600 hover:text-blue-900 transition-colors font-headline font-bold tracking-tight" href="#services">Services</a>
+        <a class="nav-link text-slate-600 hover:text-blue-900 transition-colors font-headline font-bold tracking-tight" href="#process">Process</a>
+        <a class="nav-link text-slate-600 hover:text-blue-900 transition-colors font-headline font-bold tracking-tight" href="#expertise">Expertise</a>
+        <a class="nav-link text-slate-600 hover:text-blue-900 transition-colors font-headline font-bold tracking-tight" href="#portfolio">Portfolio</a>
+        <a class="nav-link text-slate-600 hover:text-blue-900 transition-colors font-headline font-bold tracking-tight" href="#testimonials">Testimonials</a>
+      </div>
+
+      <!-- Desktop CTA + Mobile Hamburger -->
+      <div class="flex items-center gap-3">
+        <a href="#contact"
+           class="hidden md:inline-flex items-center gap-2 bg-gradient-to-r from-primary to-primary-container text-on-primary px-6 py-2.5 rounded-xl hover:opacity-90 transition-all font-headline font-bold active:scale-95">
+          Get a Quote
+        </a>
+        <button id="mobile-menu-btn"
+                class="md:hidden w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container transition-colors"
+                aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+          <span class="material-symbols-outlined text-2xl text-primary">menu</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ═══ HERO ═══ -->
+    <section class="relative min-h-screen flex items-center overflow-hidden" aria-label="Hero">
+
+      <!-- Background image -->
+      <div class="absolute inset-0 z-0">
+        <img alt="Modern energy-efficient building in Bucharest"
+             class="parallax-bg w-full h-full object-cover"
+             src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhKxmpNCfwmsIdS0nwOrlSBHkMI4UjGLWJKwhxXBSJg4_ZdPtYrngR7UA0KimI1U0O3i76vGmpMS6X6O_VzLfOF7Xa_mHCAocoqy1ZKLKOSj1oE39wztLbM9zuc45QKyhFz7HdYHPnTW_oIQ38aSxaFHGtR7HGtvIOyQLj0Ag8YJheXjk-tmNpB1fO-XgYEcPEaihN7itrdgmvlXClSeRoQ45pGHgGxkLcXD9oTkouzTjL1-MXWLogYvG_lsOfW86Rr28lF8OqG1_t"
+             width="1920" height="1080" loading="eager"/>
+        <!-- Rich directional gradient overlays -->
+        <div class="absolute inset-0 bg-gradient-to-r from-[#001939]/95 via-[#001939]/75 to-[#001939]/20"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-[#001939]/80 via-transparent to-[#001939]/30"></div>
+      </div>
+
+      <!-- Dot grid pattern -->
+      <div class="absolute inset-0 z-[1] opacity-[0.07]"
+           style="background-image:radial-gradient(circle,#fff 1px,transparent 1px);background-size:32px 32px;" aria-hidden="true"></div>
+
+      <!-- Ambient floating orbs (CSS only, always visible) -->
+      <div class="absolute top-[-80px] right-[-80px] w-[480px] h-[480px] rounded-full pointer-events-none z-[1]"
+           style="background:radial-gradient(circle,rgba(27,109,36,0.20) 0%,transparent 70%);animation:orb-float-1 10s ease-in-out infinite;" aria-hidden="true"></div>
+      <div class="absolute bottom-[5%] left-[-60px] w-[320px] h-[320px] rounded-full pointer-events-none z-[1]"
+           style="background:radial-gradient(circle,rgba(62,95,146,0.18) 0%,transparent 70%);animation:orb-float-2 13s ease-in-out infinite;" aria-hidden="true"></div>
+
+      <!-- ── Main content grid ── -->
+      <div class="relative z-10 w-full max-w-7xl mx-auto px-6 md:px-8 pt-28 pb-20">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+
+          <!-- Left: copy (7 cols) -->
+          <div class="lg:col-span-7">
+
+            <!-- Pill badge -->
+            <div class="hero-a1 inline-flex items-center gap-2 mb-8 px-4 py-2 rounded-full border border-white/15 bg-white/8 backdrop-blur-sm">
+              <span class="w-2 h-2 rounded-full bg-secondary animate-pulse flex-shrink-0"></span>
+              <span class="text-white/80 text-xs font-semibold tracking-widest uppercase">ANRE Certified · Romania</span>
+            </div>
+
+            <!-- Headline -->
+            <h1 class="hero-a2 font-headline text-5xl md:text-6xl lg:text-7xl font-extrabold text-white leading-[1.08] tracking-tight mb-6">
+              Certified<br/>
+              <span style="color:#78dc77;">Energy Audits</span><br/>
+              for Buildings &amp; Homes
+            </h1>
+
+            <!-- Subtext -->
+            <p class="hero-a3 text-lg text-white/70 max-w-xl mb-10 leading-relaxed">
+              Fast, compliant, and professional energy certification across Romania. We bridge engineering precision with sustainable living.
+            </p>
+
+            <!-- CTAs -->
+            <div class="hero-a4 flex flex-wrap gap-4 mb-14">
+              <a href="#contact"
+                 class="btn-magnetic btn-pulse inline-flex items-center gap-2 bg-secondary text-white px-8 py-4 rounded-xl font-bold text-base hover:bg-[#166020] hover:shadow-[0_8px_32px_rgba(27,109,36,0.45)] transition-all active:scale-95">
+                <span class="material-symbols-outlined icon-fill text-lg" aria-hidden="true">mail</span>
+                Request a Quote
+              </a>
+              <a href="tel:+40700000000"
+                 class="btn-magnetic inline-flex items-center gap-2 bg-white/10 backdrop-blur border border-white/20 text-white px-8 py-4 rounded-xl font-bold text-base hover:bg-white/20 transition-all active:scale-95">
+                <span class="material-symbols-outlined icon-fill text-lg" aria-hidden="true">phone</span>
+                +40 700 000 000
+              </a>
+            </div>
+
+            <!-- Trust strip -->
+            <div class="hero-a5 flex flex-wrap gap-x-8 gap-y-4 items-center pt-8 border-t border-white/10">
+              <div class="trust-badge flex items-center gap-2.5">
+                <span class="material-symbols-outlined icon-fill text-[#78dc77] text-2xl" aria-hidden="true">verified</span>
+                <span class="text-white/80 text-sm font-medium">Certified Auditor</span>
+              </div>
+              <div class="trust-badge flex items-center gap-2.5">
+                <span class="material-symbols-outlined icon-fill text-[#78dc77] text-2xl" aria-hidden="true">architecture</span>
+                <span class="text-white/80 text-sm font-medium">900+ Projects</span>
+              </div>
+              <div class="trust-badge flex items-center gap-2.5">
+                <span class="material-symbols-outlined icon-fill text-[#78dc77] text-2xl" aria-hidden="true">speed</span>
+                <span class="text-white/80 text-sm font-medium">24h Delivery</span>
+              </div>
+              <div class="trust-badge flex items-center gap-2.5">
+                <span class="material-symbols-outlined icon-fill text-[#78dc77] text-2xl" aria-hidden="true">thumb_up</span>
+                <span class="text-white/80 text-sm font-medium">100% Approval Rate</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Energy rating card (5 cols, desktop only) -->
+          <div class="hero-a6 hidden lg:flex lg:col-span-5 justify-center items-center">
+            <div class="relative w-full max-w-sm">
+
+              <!-- Main glass card -->
+              <div class="rounded-3xl border border-white/15 bg-white/8 backdrop-blur-xl p-8 shadow-[0_32px_80px_rgba(0,0,0,0.4)]">
+                <div class="flex items-center justify-between mb-6">
+                  <div>
+                    <p class="text-white/50 text-xs font-bold tracking-widest uppercase">Energy Rating</p>
+                    <p class="text-white font-headline font-bold text-lg mt-0.5">Sample Certificate</p>
+                  </div>
+                  <div class="w-10 h-10 rounded-xl bg-secondary/20 flex items-center justify-center">
+                    <span class="material-symbols-outlined icon-fill text-[#78dc77] text-xl" aria-hidden="true">bolt</span>
+                  </div>
+                </div>
+
+                <!-- Energy grade bar -->
+                <div class="space-y-2 mb-8">
+                  <div class="flex items-center gap-3">
+                    <span class="w-8 text-xs font-black text-white/40">A+</span>
+                    <div class="flex-1 h-7 rounded-md bg-white/5 relative overflow-hidden">
+                      <div class="absolute inset-y-0 left-0 rounded-md" style="width:95%;background:linear-gradient(90deg,#1b6d24,#78dc77);"></div>
+                    </div>
+                  </div>
+                  <div class="flex items-center gap-3">
+                    <span class="w-8 text-xs font-black text-white">A</span>
+                    <div class="flex-1 h-7 rounded-md relative overflow-hidden" style="border:1.5px solid #78dc77;">
+                      <div class="absolute inset-y-0 left-0 rounded-[5px]" style="width:80%;background:linear-gradient(90deg,#166020,#1b6d24);"></div>
+                      <span class="absolute right-3 top-1/2 -translate-y-1/2 text-white text-xs font-black">← Your target</span>
+                    </div>
+                  </div>
+                  <div class="flex items-center gap-3">
+                    <span class="w-8 text-xs font-black text-white/40">B</span>
+                    <div class="flex-1 h-7 rounded-md bg-white/5 relative overflow-hidden">
+                      <div class="absolute inset-y-0 left-0 rounded-md" style="width:65%;background:#3e5f92;"></div>
+                    </div>
+                  </div>
+                  <div class="flex items-center gap-3">
+                    <span class="w-8 text-xs font-black text-white/40">C</span>
+                    <div class="flex-1 h-7 rounded-md bg-white/5 relative overflow-hidden">
+                      <div class="absolute inset-y-0 left-0 rounded-md" style="width:48%;background:#556b8c;"></div>
+                    </div>
+                  </div>
+                  <div class="flex items-center gap-3">
+                    <span class="w-8 text-xs font-black text-white/40">D</span>
+                    <div class="flex-1 h-7 rounded-md bg-white/5 relative overflow-hidden">
+                      <div class="absolute inset-y-0 left-0 rounded-md" style="width:30%;background:#8b6c3a;"></div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Mini stats row -->
+                <div class="grid grid-cols-3 gap-3">
+                  <div class="rounded-xl bg-white/5 p-3 text-center">
+                    <div class="text-[#78dc77] font-black font-headline text-xl">A</div>
+                    <div class="text-white/40 text-[10px] mt-0.5">Rating</div>
+                  </div>
+                  <div class="rounded-xl bg-white/5 p-3 text-center">
+                    <div class="text-white font-black font-headline text-xl">48h</div>
+                    <div class="text-white/40 text-[10px] mt-0.5">Delivery</div>
+                  </div>
+                  <div class="rounded-xl bg-white/5 p-3 text-center">
+                    <div class="text-white font-black font-headline text-xl">✓</div>
+                    <div class="text-white/40 text-[10px] mt-0.5">Approved</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Floating micro-badge (top right of card) -->
+              <div class="absolute -top-4 -right-4 flex items-center gap-1.5 bg-secondary text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-lg"
+                   style="animation:orb-float-3 5s ease-in-out infinite;">
+                <span class="material-symbols-outlined icon-fill text-sm" aria-hidden="true">verified</span>
+                ANRE Certified
+              </div>
+
+              <!-- Floating micro-badge (bottom left of card) -->
+              <div class="absolute -bottom-4 -left-4 flex items-center gap-1.5 bg-[#001939] border border-white/15 text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-lg backdrop-blur"
+                   style="animation:orb-float-2 7s ease-in-out infinite;">
+                <span class="w-1.5 h-1.5 bg-[#78dc77] rounded-full animate-pulse"></span>
+                Law 372/2005
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-2" aria-hidden="true">
+        <span class="text-white/40 text-[10px] font-bold tracking-[0.25em] uppercase">Scroll</span>
+        <div class="w-px h-10 bg-gradient-to-b from-white/40 to-transparent animate-pulse"></div>
+      </div>
+    </section>
+
+    <!-- ═══ SERVICES ═══ -->
+    <section class="py-24 tonal-layer-1" id="services" aria-label="Our services">
+      <div class="max-w-7xl mx-auto px-6 md:px-8">
+        <div class="mb-16 animate-hidden" data-animate>
+          <span class="section-label text-secondary font-bold tracking-widest text-sm uppercase">Our Expertise</span>
+          <h2 class="font-headline text-4xl font-extrabold text-primary mt-4">Specialized Energy Services</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Card 1 -->
+          <article class="tilt-card bg-surface-container-lowest p-8 rounded-2xl ambient-shadow animate-hidden animate-stagger-1"
+                   data-animate data-tilt-max="12">
+            <div class="tilt-card-inner">
+              <span class="service-icon material-symbols-outlined icon-fill text-secondary text-4xl mb-6" aria-hidden="true">description</span>
+              <h3 class="font-headline text-xl font-bold text-primary mb-4">Energy Certificate (CPE)</h3>
+              <p class="text-on-surface-variant mb-6 text-sm leading-relaxed">Mandatory energy performance certificates for sale, rent, or reception of new buildings.</p>
+              <a href="#contact" class="learn-more-btn text-secondary font-bold text-sm">
+                Get Started <span class="arrow-icon material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="tilt-card bg-surface-container-lowest p-8 rounded-2xl ambient-shadow animate-hidden animate-stagger-2"
+                   data-animate data-tilt-max="12">
+            <div class="tilt-card-inner">
+              <span class="service-icon material-symbols-outlined icon-fill text-secondary text-4xl mb-6" aria-hidden="true">analytics</span>
+              <h3 class="font-headline text-xl font-bold text-primary mb-4">Energy Audit Report (RAE)</h3>
+              <p class="text-on-surface-variant mb-6 text-sm leading-relaxed">Detailed technical analysis and modernization solutions for energy efficiency optimization.</p>
+              <a href="#contact" class="learn-more-btn text-secondary font-bold text-sm">
+                Get Started <span class="arrow-icon material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="tilt-card bg-surface-container-lowest p-8 rounded-2xl ambient-shadow animate-hidden animate-stagger-3"
+                   data-animate data-tilt-max="12">
+            <div class="tilt-card-inner">
+              <span class="service-icon material-symbols-outlined icon-fill text-secondary text-4xl mb-6" aria-hidden="true">eco</span>
+              <h3 class="font-headline text-xl font-bold text-primary mb-4">nZEB Compliance</h3>
+              <p class="text-on-surface-variant mb-6 text-sm leading-relaxed">Mandatory reports for nearly Zero-Energy Buildings, ensuring strict regulatory adherence.</p>
+              <a href="#contact" class="learn-more-btn text-secondary font-bold text-sm">
+                Get Started <span class="arrow-icon material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="tilt-card bg-surface-container-lowest p-8 rounded-2xl ambient-shadow animate-hidden animate-stagger-4"
+                   data-animate data-tilt-max="12">
+            <div class="tilt-card-inner">
+              <span class="service-icon material-symbols-outlined icon-fill text-secondary text-4xl mb-6" aria-hidden="true">thermostat</span>
+              <h3 class="font-headline text-xl font-bold text-primary mb-4">Thermal Imaging</h3>
+              <p class="text-on-surface-variant mb-6 text-sm leading-relaxed">Non-invasive infrared scanning to identify heat loss, air leaks, and moisture issues.</p>
+              <a href="#contact" class="learn-more-btn text-secondary font-bold text-sm">
+                Get Started <span class="arrow-icon material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ PROCESS ═══ -->
+    <section class="py-24 bg-white" id="process" aria-label="How it works">
+      <div class="max-w-7xl mx-auto px-6 md:px-8">
+        <div class="text-center mb-20 animate-hidden" data-animate>
+          <h2 class="font-headline text-4xl font-extrabold text-primary">Simplified 3-Step Process</h2>
+          <div class="w-24 h-1 bg-secondary mx-auto mt-6 rounded-full"></div>
+        </div>
+
+        <div class="process-grid grid grid-cols-1 md:grid-cols-3 gap-12">
+          <div class="process-step text-center relative animate-hidden animate-scale-up animate-stagger-1" data-animate>
+            <div class="step-number w-16 h-16 bg-primary text-white flex items-center justify-center rounded-2xl mx-auto mb-8 font-headline text-2xl font-bold shadow-lg" aria-hidden="true">1</div>
+            <h3 class="font-headline text-xl font-bold text-primary mb-4">Contact Us</h3>
+            <p class="text-on-surface-variant px-4">Reach out via phone or form with your property details for an immediate estimate.</p>
+          </div>
+          <div class="process-step text-center relative animate-hidden animate-scale-up animate-stagger-2" data-animate>
+            <div class="step-number w-16 h-16 bg-primary text-white flex items-center justify-center rounded-2xl mx-auto mb-8 font-headline text-2xl font-bold shadow-lg" aria-hidden="true">2</div>
+            <h3 class="font-headline text-xl font-bold text-primary mb-4">Property Evaluation</h3>
+            <p class="text-on-surface-variant px-4">Our certified experts conduct a site visit or remote analysis of your documentation.</p>
+          </div>
+          <div class="process-step text-center relative animate-hidden animate-scale-up animate-stagger-3" data-animate>
+            <div class="step-number w-16 h-16 bg-primary text-white flex items-center justify-center rounded-2xl mx-auto mb-8 font-headline text-2xl font-bold shadow-lg" aria-hidden="true">3</div>
+            <h3 class="font-headline text-xl font-bold text-primary mb-4">Report Delivery</h3>
+            <p class="text-on-surface-variant px-4">Receive your certified report in digital and physical format within 24–48 hours.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ WHY CHOOSE US ═══ -->
+    <section class="py-24 tonal-layer-2" id="expertise" aria-label="Why choose us">
+      <div class="max-w-7xl mx-auto px-6 md:px-8 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+        <div class="img-zoom-wrap animate-hidden animate-slide-left shadow-2xl" data-animate>
+          <img alt="Technical architectural drawings and energy efficiency report on a modern office desk"
+               class="w-full"
+               loading="lazy" width="720" height="540"
+               src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMjIQ918svg2gvVmVHjCOKIaOVZTUTGy3Y2SDc6YB0Hd0xenMKJW9ZiO0kG5WPpfyDhfQOUIABxjnMx_AFaD6cJ6-t6tz3J_jeV--FUGzbz1EYc0b6tza-YAdeZheaF3-VIoSIOqmW2UvqIIwaIsw2jxs0-OJ6VAt2WAAZ_St91tKM_2uAKIXnJl4SiDmzkNHqetQ2RCnWBI7jtFz7kFHrWu0RnoyWvWerGg0CBpBiB-KQzs4T8mjZ7-F6pxuX88R0XvbGvBJSUSbc"/>
+        </div>
+        <div>
+          <h2 class="font-headline text-4xl font-extrabold text-primary mb-12 animate-hidden" data-animate>
+            The Architect of Energy Efficiency
+          </h2>
+          <div class="space-y-6">
+            <div class="benefit-row flex gap-4 p-6 bg-white rounded-xl shadow-sm border-l-4 border-secondary animate-hidden animate-stagger-1" data-animate>
+              <span class="benefit-icon material-symbols-outlined icon-fill text-secondary" aria-hidden="true">workspace_premium</span>
+              <div>
+                <h4 class="font-bold text-primary">Certified &amp; Experienced</h4>
+                <p class="text-sm text-on-surface-variant mt-1">Authorized auditors with over a decade of experience in Romanian real estate.</p>
+              </div>
+            </div>
+            <div class="benefit-row flex gap-4 p-6 bg-white rounded-xl shadow-sm animate-hidden animate-stagger-2" data-animate>
+              <span class="benefit-icon material-symbols-outlined icon-fill text-secondary" aria-hidden="true">bolt</span>
+              <div>
+                <h4 class="font-bold text-primary">Fast Turnaround</h4>
+                <p class="text-sm text-on-surface-variant mt-1">We value your time. Most certificates are delivered within 1 business day.</p>
+              </div>
+            </div>
+            <div class="benefit-row flex gap-4 p-6 bg-white rounded-xl shadow-sm animate-hidden animate-stagger-3" data-animate>
+              <span class="benefit-icon material-symbols-outlined icon-fill text-secondary" aria-hidden="true">fact_check</span>
+              <div>
+                <h4 class="font-bold text-primary">Accurate Reports</h4>
+                <p class="text-sm text-on-surface-variant mt-1">Rigorous methodology ensuring 100% compliance with Law 372/2005.</p>
+              </div>
+            </div>
+            <div class="benefit-row flex gap-4 p-6 bg-white rounded-xl shadow-sm animate-hidden animate-stagger-4" data-animate>
+              <span class="benefit-icon material-symbols-outlined icon-fill text-secondary" aria-hidden="true">sell</span>
+              <div>
+                <h4 class="font-bold text-primary">Affordable Pricing</h4>
+                <p class="text-sm text-on-surface-variant mt-1">Competitive rates without compromising on technical quality or detail.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ STATS / PORTFOLIO ═══ -->
+    <section class="py-24 bg-primary text-white overflow-hidden" id="portfolio" aria-label="Our achievements">
+      <div class="max-w-7xl mx-auto px-6 md:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+          <div class="lg:col-span-4 bg-white/5 p-12 rounded-2xl flex flex-col justify-center animate-hidden animate-slide-left" data-animate>
+            <h2 class="font-headline text-3xl font-bold mb-6">Proven Performance</h2>
+            <p class="text-on-primary-container leading-relaxed">Across Romania, we have set the standard for energy auditing in both private and commercial sectors.</p>
+          </div>
+
+          <div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="stat-card tilt-card bg-gradient-to-br from-secondary/20 to-secondary/10 p-10 rounded-2xl border border-white/10 animate-hidden animate-stagger-1" data-animate data-tilt-max="10">
+              <div class="tilt-card-inner">
+                <div class="stat-number text-5xl font-black font-headline mb-4">
+                  <span class="counter-value" data-target="900" data-suffix="+" aria-label="Over 900 completed projects">0+</span>
+                </div>
+                <div class="text-xl font-bold text-secondary">Completed Projects</div>
+                <p class="mt-4 text-on-primary-container text-sm">Successfully delivered for apartments, houses, and industrial halls.</p>
+              </div>
+            </div>
+            <div class="stat-card tilt-card bg-white/5 p-10 rounded-2xl border border-white/10 animate-hidden animate-stagger-2" data-animate data-tilt-max="10">
+              <div class="tilt-card-inner">
+                <div class="stat-number text-5xl font-black font-headline mb-4">
+                  <span class="counter-value" data-target="120" data-suffix="+" aria-label="Over 120 commercial audits">0+</span>
+                </div>
+                <div class="text-xl font-bold text-secondary">Commercial Audits</div>
+                <p class="mt-4 text-on-primary-container text-sm">Comprehensive reports for malls, office buildings, and retail chains.</p>
+              </div>
+            </div>
+            <div class="stat-card tilt-card bg-white/5 p-10 rounded-2xl border border-white/10 animate-hidden animate-stagger-3" data-animate data-tilt-max="10">
+              <div class="tilt-card-inner">
+                <div class="stat-number text-5xl font-black font-headline mb-4">
+                  <span class="counter-value" data-target="15" data-suffix="+" aria-label="15 or more counties served">0+</span>
+                </div>
+                <div class="text-xl font-bold text-secondary">Counties Served</div>
+                <p class="mt-4 text-on-primary-container text-sm">Active presence throughout Bucharest and regional hubs.</p>
+              </div>
+            </div>
+            <div class="stat-card tilt-card bg-gradient-to-br from-primary-container to-primary p-10 rounded-2xl border border-white/10 animate-hidden animate-stagger-4" data-animate data-tilt-max="10">
+              <div class="tilt-card-inner">
+                <div class="stat-number text-5xl font-black font-headline mb-4">
+                  <span class="counter-value" data-target="100" data-suffix="%" aria-label="100 percent approval rate">0%</span>
+                </div>
+                <div class="text-xl font-bold text-secondary">Approval Rate</div>
+                <p class="mt-4 text-on-primary-container text-sm">Every report we issue is legally binding and accepted by all authorities.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ TESTIMONIALS ═══ -->
+    <section class="py-24 bg-white" id="testimonials" aria-label="Client testimonials">
+      <div class="max-w-7xl mx-auto px-6 md:px-8">
+        <div class="mb-16 animate-hidden" data-animate>
+          <h2 class="font-headline text-4xl font-extrabold text-primary">What Our Clients Say</h2>
+          <div class="w-16 h-1 bg-secondary mt-4 rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <blockquote class="tilt-card testimonial-card relative p-8 tonal-layer-1 rounded-2xl animate-hidden animate-stagger-1" data-animate data-tilt-max="8">
+            <div class="tilt-card-inner">
+              <div class="star-row flex text-yellow-500 mb-6" aria-label="5 stars">
+                <span class="material-symbols-outlined icon-fill" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined icon-fill" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined icon-fill" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined icon-fill" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined icon-fill" aria-hidden="true">star</span>
+              </div>
+              <p class="italic text-on-surface-variant mb-8 leading-relaxed">"Extremely professional. I needed an energy certificate for my apartment sale in Bucharest and they delivered it the next morning. Highly recommend!"</p>
+              <footer class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center text-white font-bold text-sm" aria-hidden="true">AI</div>
+                <cite class="font-bold text-primary not-italic">Andrei Ionescu</cite>
+              </footer>
+            </div>
+          </blockquote>
+
+          <blockquote class="tilt-card testimonial-card relative p-8 tonal-layer-1 rounded-2xl animate-hidden animate-stagger-2" data-animate data-tilt-max="8">
+            <div class="tilt-card-inner">
+              <div class="star-row flex text-yellow-500 mb-6" aria-label="5 stars">
+                <span class="material-symbols-outlined icon-fill" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined icon-fill" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined icon-fill" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined icon-fill" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined icon-fill" aria-hidden="true">star</span>
+              </div>
+              <p class="italic text-on-surface-variant mb-8 leading-relaxed">"Their thermal imaging report saved us thousands in potential heating costs by identifying invisible air leaks in our new office building."</p>
+              <footer class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center text-white font-bold text-sm" aria-hidden="true">EP</div>
+                <cite class="font-bold text-primary not-italic">Elena Popescu</cite>
+              </footer>
+            </div>
+          </blockquote>
+
+          <blockquote class="tilt-card testimonial-card relative p-8 tonal-layer-1 rounded-2xl animate-hidden animate-stagger-3" data-animate data-tilt-max="8">
+            <div class="tilt-card-inner">
+              <div class="star-row flex text-yellow-500 mb-6" aria-label="5 stars">
+                <span class="material-symbols-outlined icon-fill" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined icon-fill" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined icon-fill" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined icon-fill" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined icon-fill" aria-hidden="true">star</span>
+              </div>
+              <p class="italic text-on-surface-variant mb-8 leading-relaxed">"The nZEB compliance report was done with incredible attention to detail. Excellent communication throughout the entire process."</p>
+              <footer class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-primary-container rounded-full flex items-center justify-center text-white font-bold text-sm" aria-hidden="true">MR</div>
+                <cite class="font-bold text-primary not-italic">Marius Radu</cite>
+              </footer>
+            </div>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ CTA BANNER ═══ -->
+    <section class="py-24 tonal-layer-3" aria-label="Call to action">
+      <div class="max-w-5xl mx-auto px-6 md:px-8">
+        <div class="animate-hidden animate-scale-up" data-animate>
+          <div class="bg-primary-container p-12 md:p-20 rounded-3xl text-center relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-80 h-80 bg-secondary/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 pointer-events-none" aria-hidden="true"></div>
+            <div class="absolute bottom-0 left-0 w-64 h-64 bg-primary/20 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2 pointer-events-none" aria-hidden="true"></div>
+            <div class="relative z-10">
+              <h2 class="font-headline text-4xl md:text-5xl font-extrabold text-white mb-6">Need Your Energy Certificate?</h2>
+              <p class="text-on-primary-container text-xl mb-10 max-w-2xl mx-auto">Get your report quickly and hassle-free with Romania's leading precision consultants.</p>
+              <a href="#contact"
+                 class="btn-magnetic btn-pulse inline-block bg-secondary text-white px-10 py-5 rounded-xl font-bold text-lg hover:shadow-2xl hover:scale-105 transition-all active:scale-95">
+                Get Free Quote
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ CONTACT ═══ -->
+    <section class="py-24 bg-white" id="contact" aria-label="Contact us">
+      <div class="max-w-7xl mx-auto px-6 md:px-8 grid grid-cols-1 lg:grid-cols-2 gap-16">
+
+        <!-- Left: Contact Info -->
+        <div>
+          <h2 class="font-headline text-4xl font-extrabold text-primary mb-4 animate-hidden" data-animate>
+            Contact Our Office
+          </h2>
+          <p class="text-on-surface-variant mb-12 animate-hidden" data-animate>
+            Whether you're a developer or a homeowner, we're here to provide the technical expertise you need for energy compliance.
+          </p>
+
+          <address class="not-italic space-y-6">
+            <a href="tel:+40700000000" class="contact-link flex items-center gap-6 animate-hidden animate-stagger-1" data-animate>
+              <div class="contact-icon-wrap w-12 h-12 bg-secondary/10 rounded-full flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-fill text-secondary" aria-hidden="true">phone</span>
+              </div>
+              <div>
+                <div class="text-xs font-bold text-slate-400 uppercase tracking-widest">Call Us</div>
+                <div class="text-xl font-bold text-primary hover:text-secondary transition-colors">+40 700 000 000</div>
+              </div>
+            </a>
+            <a href="mailto:office@precision-architect.ro" class="contact-link flex items-center gap-6 animate-hidden animate-stagger-2" data-animate>
+              <div class="contact-icon-wrap w-12 h-12 bg-secondary/10 rounded-full flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-fill text-secondary" aria-hidden="true">mail</span>
+              </div>
+              <div>
+                <div class="text-xs font-bold text-slate-400 uppercase tracking-widest">Email</div>
+                <div class="text-xl font-bold text-primary hover:text-secondary transition-colors">office@precision-architect.ro</div>
+              </div>
+            </a>
+            <div class="contact-link flex items-center gap-6 animate-hidden animate-stagger-3" data-animate>
+              <div class="contact-icon-wrap w-12 h-12 bg-secondary/10 rounded-full flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-fill text-secondary" aria-hidden="true">location_on</span>
+              </div>
+              <div>
+                <div class="text-xs font-bold text-slate-400 uppercase tracking-widest">Address</div>
+                <div class="text-xl font-bold text-primary">Calea Victoriei 100, București</div>
+              </div>
+            </div>
+          </address>
+
+          <div class="mt-12 rounded-2xl overflow-hidden grayscale contrast-125 border border-outline-variant h-64 animate-hidden animate-slide-left" data-animate>
+            <img alt="Bucharest city center street grid aerial view"
+                 class="w-full h-full object-cover"
+                 loading="lazy" width="640" height="256"
+                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9r1sr5cu2T48BvW-wjFFtrQ16TCEjcvdpYxeHyb9ocgPZL1tXZrEE_GmQDyg840LVY7qqzm0hMlJUST8vI-xi_pX-CX0nO6R7h-9MtCHDqLnWa5qGAVybo4YIeba06SJw7rNtxnA1Rj7PO3JFkr1Ji17sRnzZF0dD-3bcQT8ffrN1e1lx6h7DEamxx-iQdHr4Vg9_1M1RcBav86DFZrA_R2jHugZLHoy-HTayHdUHVI4xAeM5a7CVUjCl_s4xweQKdMsGgXHoKt0F"/>
+          </div>
+        </div>
+
+        <!-- Right: Contact Form -->
+        <div id="form-container" class="bg-surface-container p-10 rounded-2xl animate-hidden animate-slide-right" data-animate>
+          <h3 class="font-headline text-2xl font-bold text-primary mb-8">Request an Audit</h3>
+          <form id="contact-form" class="space-y-5" novalidate aria-label="Audit request form">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <div>
+                <label for="field-name" class="block text-sm font-bold text-on-surface-variant mb-2">
+                  Full Name <span class="text-error" aria-hidden="true">*</span>
+                </label>
+                <input id="field-name" name="name" type="text"
+                       data-rule="required minlength:2" data-label="Full Name"
+                       class="w-full bg-surface-container-high border-none focus:bg-surface-container-lowest focus:ring-0 rounded-xl p-4 transition-all"
+                       placeholder="Ion Popescu" autocomplete="name" required/>
+                <span class="field-error-msg hidden" id="err-name" role="alert"></span>
+              </div>
+              <div>
+                <label for="field-email" class="block text-sm font-bold text-on-surface-variant mb-2">
+                  Email Address <span class="text-error" aria-hidden="true">*</span>
+                </label>
+                <input id="field-email" name="email" type="email"
+                       data-rule="required email" data-label="Email"
+                       class="w-full bg-surface-container-high border-none focus:bg-surface-container-lowest focus:ring-0 rounded-xl p-4 transition-all"
+                       placeholder="ion@example.com" autocomplete="email" required/>
+                <span class="field-error-msg hidden" id="err-email" role="alert"></span>
+              </div>
+            </div>
+
+            <div>
+              <label for="field-phone" class="block text-sm font-bold text-on-surface-variant mb-2">
+                Phone Number <span class="text-error" aria-hidden="true">*</span>
+              </label>
+              <input id="field-phone" name="phone" type="tel"
+                     data-rule="required phone" data-label="Phone"
+                     class="w-full bg-surface-container-high border-none focus:bg-surface-container-lowest focus:ring-0 rounded-xl p-4 transition-all"
+                     placeholder="+40 700 000 000" autocomplete="tel" required/>
+              <span class="field-error-msg hidden" id="err-phone" role="alert"></span>
+            </div>
+
+            <div>
+              <label for="field-property" class="block text-sm font-bold text-on-surface-variant mb-2">
+                Property Type <span class="text-error" aria-hidden="true">*</span>
+              </label>
+              <select id="field-property" name="property_type"
+                      data-rule="required" data-label="Property Type"
+                      class="w-full bg-surface-container-high border-none focus:bg-surface-container-lowest focus:ring-0 rounded-xl p-4 transition-all"
+                      required>
+                <option value="">Select a type…</option>
+                <option value="apartment">Apartment</option>
+                <option value="house">House / Villa</option>
+                <option value="commercial">Commercial Building</option>
+                <option value="industrial">Industrial Facility</option>
+              </select>
+              <span class="field-error-msg hidden" id="err-property" role="alert"></span>
+            </div>
+
+            <div>
+              <label for="field-message" class="block text-sm font-bold text-on-surface-variant mb-2">
+                Message <span class="text-xs font-normal text-slate-400">(Optional)</span>
+              </label>
+              <textarea id="field-message" name="message" rows="4"
+                        data-rule="none" data-label="Message"
+                        class="w-full bg-surface-container-high border-none focus:bg-surface-container-lowest focus:ring-0 rounded-xl p-4 transition-all resize-none"
+                        placeholder="Tell us about your property…"></textarea>
+            </div>
+
+            <!-- Hidden honeypot to catch spam bots -->
+            <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off"/>
+
+            <button id="submit-btn" type="submit"
+                    class="w-full bg-primary text-white font-bold py-4 rounded-xl hover:bg-primary-container transition-all hover:shadow-lg active:scale-95 flex items-center justify-center gap-2">
+              <span id="submit-text">Send Inquiry</span>
+              <span id="submit-spinner" class="material-symbols-outlined text-base hidden" aria-hidden="true">progress_activity</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="w-full pt-16 pb-8 bg-slate-100 border-t border-slate-200" role="contentinfo">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-6 md:px-8 max-w-7xl mx-auto">
+      <div class="md:col-span-1">
+        <div class="text-lg font-bold text-blue-900 font-headline mb-4">Precision Architect</div>
+        <p class="text-slate-500 text-sm leading-relaxed">Pioneering energy efficiency through technical excellence and engineering rigor in Romania's construction sector.</p>
+      </div>
+      <nav aria-label="Footer links">
+        <h4 class="font-bold text-primary mb-5">Links</h4>
+        <ul class="space-y-3">
+          <li><a class="footer-link text-slate-500 hover:text-secondary transition-colors text-sm" href="#">Privacy Policy<span class="footer-arrow">›</span></a></li>
+          <li><a class="footer-link text-slate-500 hover:text-secondary transition-colors text-sm" href="#">GDPR Compliance<span class="footer-arrow">›</span></a></li>
+          <li><a class="footer-link text-slate-500 hover:text-secondary transition-colors text-sm" href="#">Terms of Service<span class="footer-arrow">›</span></a></li>
+          <li><a class="footer-link text-slate-500 hover:text-secondary transition-colors text-sm" href="#">Cookie Policy<span class="footer-arrow">›</span></a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Footer services">
+        <h4 class="font-bold text-primary mb-5">Services</h4>
+        <ul class="space-y-3">
+          <li><a class="footer-link text-slate-500 hover:text-secondary transition-colors text-sm" href="#services">Energy Certificates<span class="footer-arrow">›</span></a></li>
+          <li><a class="footer-link text-slate-500 hover:text-secondary transition-colors text-sm" href="#services">Energy Audits<span class="footer-arrow">›</span></a></li>
+          <li><a class="footer-link text-slate-500 hover:text-secondary transition-colors text-sm" href="#services">nZEB Reports<span class="footer-arrow">›</span></a></li>
+          <li><a class="footer-link text-slate-500 hover:text-secondary transition-colors text-sm" href="#services">Thermal Imaging<span class="footer-arrow">›</span></a></li>
+        </ul>
+      </nav>
+      <div>
+        <h4 class="font-bold text-primary mb-5">Newsletter</h4>
+        <p class="text-slate-500 text-sm mb-4">Stay updated with the latest energy regulations.</p>
+        <form id="newsletter-form" class="flex" novalidate aria-label="Newsletter subscription">
+          <label for="newsletter-email" class="sr-only">Email address</label>
+          <input id="newsletter-email" name="email" type="email" autocomplete="email"
+                 class="w-full bg-white border border-slate-200 rounded-l-xl text-sm px-4 py-3 focus:outline-none focus:border-secondary transition-colors"
+                 placeholder="your@email.com"/>
+          <button type="submit" class="bg-secondary text-white px-4 py-3 rounded-r-xl hover:opacity-90 transition-opacity" aria-label="Subscribe">
+            <span class="material-symbols-outlined text-sm" aria-hidden="true">send</span>
+          </button>
+        </form>
+        <span id="newsletter-msg" class="text-xs mt-2 hidden" aria-live="polite"></span>
+      </div>
+    </div>
+
+    <div class="mt-12 pt-8 border-t border-slate-200 text-center max-w-7xl mx-auto px-6 md:px-8">
+      <p class="text-slate-500 text-sm">© 2024 Precision Architect Consulting. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript modules — loaded as ES modules -->
+  <script type="module" src="assets/js/main.js"></script>
+
+</body>
+</html>
